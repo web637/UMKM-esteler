@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Esteler Abah – Es Teler & Eskrim Segar</title>
+<meta name="description" content="Esteler Abah menyediakan Es Teler & Eskrim segar, lezat, dan harga terjangkau. Order mudah via WhatsApp.">
+<meta property="og:title" content="Esteler Abah - Es Teler & Eskrim Segar dan Lezat">
+<meta property="og:description" content="Nikmati segarnya Es Teler & Eskrim dari Esteler Abah. Order sekarang via WhatsApp.">
+<meta property="og:image" content="https://web189.github.io/EsTeler-Abah/banner1.jpg">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;600;700&family=Bricolage+Grotesque:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">🧊</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+    <p>Menyiapkan kesegaran...</p>
+  </div>
+</div>
+
+<!-- CURSOR GLOW -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- MUSIC PLAYER -->
+<div class="music-player" id="musicPlayer">
+  <button id="musicBtn" onclick="toggleMusic()" aria-label="Toggle musik">
+    <span class="music-icon"><i class="fa-solid fa-music"></i></span>
+    <span class="music-wave" id="musicWave">
+      <span></span><span></span><span></span><span></span>
+    </span>
+    <span id="musicLabel">Play</span>
+  </button>
+</div>
+
+<!-- HERO -->
+<header class="hero" id="hero">
+  <div class="hero-bg">
+    <img src="banner.jpg" alt="Es Teler Abah" class="hero-img" id="heroImg">
+    <div class="hero-gradient"></div>
+    <div class="hero-noise"></div>
+  </div>
+
+  <!-- Floating particles -->
+  <div class="particles" id="particles"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span>✨</span> Segar &amp; Lezat Sejak 2020
+    </div>
+    <h1 class="hero-title">
+      <span class="title-main" id="heroTitle">Esteler</span>
+      <span class="title-accent">Abah</span>
+    </h1>
+    <p class="hero-sub">Es Teler &amp; Eskrim — Segarnya Bikin Nagih!</p>
+    <div class="hero-actions">
+      <a href="#products" class="btn-primary hero-cta">
+        <i class="fa-solid fa-bowl-food"></i> Lihat Menu
+      </a>
+      <a href="https://wa.me/6283895744805" class="btn-outline" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i> Order Sekarang
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num" data-count="500">0</span><span>+</span><p>Pelanggan Happy</p></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" data-count="2">0</span><span>+</span><p>Menu Segar</p></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" data-count="100">0</span><span>%</span><p>Bahan Alami</p></div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</header>
+
+<!-- MARQUEE STRIP -->
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <span>🧊 Es Teler Spesial</span>
+    <span>⭐ Best Seller</span>
+    <span>🍦 Eskrim Aneka Rasa</span>
+    <span>🔥 Promo Hari Ini</span>
+    <span>✅ Bahan Segar</span>
+    <span>📱 Order via WhatsApp</span>
+    <span>🧊 Es Teler Spesial</span>
+    <span>⭐ Best Seller</span>
+    <span>🍦 Eskrim Aneka Rasa</span>
+    <span>🔥 Promo Hari Ini</span>
+    <span>✅ Bahan Segar</span>
+    <span>📱 Order via WhatsApp</span>
+  </div>
+</div>
+
+<main class="main-content">
+
+  <!-- PROMO BANNER -->
+  <section class="promo-section">
+    <div class="promo-card">
+      <div class="promo-deco"></div>
+      <div class="promo-left">
+        <div class="promo-tag">🔥 Promo Spesial</div>
+        <h2>Cobain Es Teler &amp; Eskrim <span class="highlight">Terfavorit!</span></h2>
+        <p>Segarnya bikin nagih, harganya bikin senyum. Cocok buat keluarga &amp; segala suasana!</p>
+        <a href="https://wa.me/6283895744805" class="btn-primary" target="_blank">
+          <i class="fa-brands fa-whatsapp"></i> Pesan Sekarang
+        </a>
+      </div>
+      <div class="promo-right">
+        <div class="promo-emoji-stack">
+          <span class="pe pe1">🧊</span>
+          <span class="pe pe2">🍦</span>
+          <span class="pe pe3">⭐</span>
+          <span class="pe pe4">🥥</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products-section" id="products">
+    <div class="section-header">
+      <div class="section-tag">Menu Kami</div>
+      <h2>Pilihan <span class="highlight">Segar</span> Hari Ini</h2>
+      <p>Dibuat dari bahan pilihan, langsung segar ke tanganmu</p>
+    </div>
+
+    <div class="products-grid">
+
+      <!-- CARD 1 -->
+      <div class="product-card" data-reveal>
+        <div class="card-glow"></div>
+        <div class="card-img-wrap">
+          <img src="banner.jpg" alt="Es Teler Spesial" loading="lazy">
+          <div class="card-badge">⭐ Best Seller</div>
+          <div class="card-overlay">
+            <button class="quick-order" onclick="order('Es Teler Spesial')">
+              <i class="fa-brands fa-whatsapp"></i> Quick Order
+            </button>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="card-tags">
+            <span class="tag">Alpukat</span>
+            <span class="tag">Kelapa</span>
+            <span class="tag">Jelly</span>
+          </div>
+          <h3>Es Teler Spesial</h3>
+          <p>Perpaduan alpukat, kelapa, dan jelly segar dengan rasa creamy dan nikmat yang bikin ketagihan.</p>
+          <div class="card-rating">
+            <span>⭐⭐⭐⭐⭐</span>
+            <span class="rating-num">5.0</span>
+          </div>
+          <div class="card-footer">
+            <span class="price-tag">Siap Order</span>
+            <button class="btn-wa" onclick="order('Es Teler Spesial')">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="product-card" data-reveal>
+        <div class="card-glow green"></div>
+        <div class="card-img-wrap">
+          <img src="banner.jpg" alt="Eskrim Aneka Rasa" loading="lazy">
+          <div class="card-badge new">🍦 Fresh</div>
+          <div class="card-overlay">
+            <button class="quick-order" onclick="order('Eskrim Aneka Rasa')">
+              <i class="fa-brands fa-whatsapp"></i> Quick Order
+            </button>
+          </div>
+        </div>
+        <div class="card-info">
+          <div class="card-tags">
+            <span class="tag">Creamy</span>
+            <span class="tag">Dingin</span>
+            <span class="tag">Lembut</span>
+          </div>
+          <h3>Eskrim Aneka Rasa</h3>
+          <p>Tekstur lembut, dingin, dan creamy dengan berbagai pilihan rasa favorit yang bikin senyum.</p>
+          <div class="card-rating">
+            <span>⭐⭐⭐⭐⭐</span>
+            <span class="rating-num">5.0</span>
+          </div>
+          <div class="card-footer">
+            <span class="price-tag">Siap Order</span>
+            <button class="btn-wa" onclick="order('Eskrim Aneka Rasa')">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="whyus-section">
+    <div class="section-header">
+      <div class="section-tag">Keunggulan Kami</div>
+      <h2>Kenapa Pilih <span class="highlight">Esteler Abah?</span></h2>
+    </div>
+    <div class="whyus-grid">
+      <div class="whyus-card" data-reveal>
+        <div class="whyus-icon">🥥</div>
+        <h4>Bahan Alami</h4>
+        <p>Dipilih langsung dari bahan segar berkualitas terbaik setiap harinya</p>
+      </div>
+      <div class="whyus-card" data-reveal>
+        <div class="whyus-icon">⚡</div>
+        <h4>Order Cepat</h4>
+        <p>Pesan via WhatsApp, langsung diproses tanpa ribet dan antri lama</p>
+      </div>
+      <div class="whyus-card" data-reveal>
+        <div class="whyus-icon">💚</div>
+        <h4>Harga Terjangkau</h4>
+        <p>Segar, enak, dan harga bersahabat untuk semua kalangan keluarga</p>
+      </div>
+      <div class="whyus-card" data-reveal>
+        <div class="whyus-icon">😍</div>
+        <h4>Bikin Nagih</h4>
+        <p>Rasa autentik yang selalu bikin pelanggan balik lagi dan lagi</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-wave">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#0d1117"/>
+    </svg>
+  </div>
+  <div class="footer-body">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">🧊 Esteler Abah</div>
+        <p>Es Teler &amp; Eskrim segar yang bikin hari-harimu lebih menyenangkan.</p>
+        <div class="footer-social">
+          <a href="https://wa.me/6283895744805" target="_blank" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-contact">
+        <h4>Hubungi Kami</h4>
+        <a href="https://wa.me/6283895744805" class="footer-wa" target="_blank">
+          <i class="fa-brands fa-whatsapp"></i>
+          0838-9574-4805
+        </a>
+        <p class="footer-hint">Kami siap melayani pesanan Anda!</p>
+      </div>
+      <div class="footer-app">
+        <h4>Download App</h4>
+        <a href="https://drive.google.com/file/d/1CgQH0s-_R5lKESFMpcy0eR6GuOlbRqdF/view?usp=sharing" target="_blank" class="playstore-btn">
+          <img src="playstore.png" alt="Download App">
+          <span>Get the App</span>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Esteler Abah · All rights reserved</p>
+      <p class="credit">Powered by <a href="https://instagram.com/benyoriki" target="_blank">iG@benyoriki</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- WA FLOAT BUTTON -->
+<a href="https://wa.me/6283895744805" class="wa-float" target="_blank" aria-label="Chat WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+  <span class="wa-tooltip">Order Sekarang!</span>
+</a>
+
+<!-- SCROLL TO TOP -->
+<button class="scroll-top" id="scrollTop" onclick="scrollToTop()" aria-label="Scroll to top">
+  <i class="fa-solid fa-chevron-up"></i>
+</button>
+
+<!-- AUDIO -->
+<audio id="musik" src="musik.mp3" loop></audio>
+
+<script src="app.js"></script>
+</body>
+</html>
